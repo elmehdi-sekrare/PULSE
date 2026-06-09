@@ -1,0 +1,12 @@
+{
+  "name": "pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PULSE by El Mehdi: wireless headphones landing page",
+  "author": "El Mehdi Sekrare",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs 5363 dist"
+  }
+}
